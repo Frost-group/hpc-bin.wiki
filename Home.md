@@ -1,3 +1,5 @@
 Welcome to the hpc-bin wiki!
 
 [[Jarv's Guide to the HPC]]
+
+[[Jarv's Guide to Gaussian]]
