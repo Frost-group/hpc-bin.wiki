@@ -6,7 +6,7 @@
 
 ` set light_count, 0 ` - set number of directed lights to zero, therefore no shadows (also speeds ray trace)
 
-` set ambient 0.6 ; set direct 0.4 ` - play with mix of ambient and direct light. Fully ambient and your spheres are glowing and you can't see the edges
+` set ambient, 0.6 ; set, direct 0.4 ` - play with mix of ambient and direct light. Fully ambient and your spheres are glowing and you can't see the edges
 
 ` show spheres ` - the way to solid state joy; show vdW spheres for your atoms
 
