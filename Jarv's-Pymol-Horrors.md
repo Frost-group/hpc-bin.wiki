@@ -29,11 +29,13 @@ set ray_shadows, off
 viewport 1920,1080
 ```
 
-## Colour some atoms:
+## Atom-based (or selection based) differentiation:
 
 ` color grey, (name N*) `
 
 ` set transparency, 0.2, (name N*) `
+
+` show spheres, (name Cs) ` - put a nice big vdW sphere on the Cs ions
 
 odd form for stick_transparency (i.e. what we're always doing for organic electronics)
 ` set_bond stick_transparency, 0.2, (name N*) `
