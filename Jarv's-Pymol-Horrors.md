@@ -10,6 +10,34 @@
 
 ` show spheres ` - the way to solid state joy; show vdW spheres for your atoms
 
+# Ray Tracing
+
+A good starting point for ray tracing:
+
+```
+set ray_orthoscopic, on # no silly perspective
+set ray_trace_fog, 0  # off
+
+set ambient, 1
+set reflect, 0
+set specular, off # dull balls
+
+bg_color white
+set antialias, 2
+set ray_shadows, off
+
+viewport 1920,1080
+```
+
+## Colour some atoms:
+
+` color grey, (name N*) `
+
+` set transparency, 0.2, (name N*) `
+
+odd form for stick_transparency (i.e. what we're always doing for organic electronics)
+` set_bond stick_transparency, 0.2, (name N*) `
+
 # Ray tracing
 
 ` set antialias, 2 ` - maximum anti-alias for ray tracing
