@@ -29,6 +29,12 @@ set ray_shadows, off
 viewport 1920,1080
 ```
 
+` set antialias, 2 ` - maximum anti-alias for ray tracing
+
+` bg_color white ` - white background for publication; requires anti-alias + ray trace to avoid jaggies
+
+` ray 2048, 1524 ; save raytrace.png ` - large poster / slide friendly ray trace & immediately save, to avoid risking disrupting Pymol with an inconsiderate mouse move while it's raytracing
+
 ## Atom-based (or selection based) differentiation:
 
 ` color grey, (name N*) `
@@ -40,13 +46,15 @@ viewport 1920,1080
 odd form for stick_transparency (i.e. what we're always doing for organic electronics)
 ` set_bond stick_transparency, 0.2, (name N*) `
 
-# Ray tracing
+## Coarse grain simulations
 
-` set antialias, 2 ` - maximum anti-alias for ray tracing
+Most useful thing is to show spheres, then manipulate the vdW radii to fit the 'pseudo atom' you are modelling. You can also use this to make nice intersecting pseudo-atom + atomistic model renders.
 
-` bg_color white ` - white background for publication; requires anti-alias + ray trace to avoid jaggies
-
-` ray 2048, 1524 ; save raytrace.png ` - large poster / slide friendly ray trace & immediately save, to avoid risking disrupting Pymol with an inconsiderate mouse move while it's raytracing
+```
+alter (name c), vdw=5.1
+alter (name p), vdw=5.0
+show spheres
+```
 
 ## HD Video for YouTube
 
