@@ -74,3 +74,5 @@ Generate libx264 mp4 file with ffmpeg:-
 via http://superuser.com/questions/533695/how-can-i-convert-a-series-of-png-images-to-a-video-for-youtube
 
 ` ffmpeg -framerate 30 -i 6x6x6_battenberg_50K_raytrace_spheres_%04d.png -s:v 1280x720 -c:v libx264 -profile:v high -crf 23 -pix_fmt yuv420p -r 30 youtube.mp4 `
+
+'-crf' -> "constant rate factor"; preserves level of quality in scenes. Set to 18 for more or less perfect reproduction (i.e. when you've just spent a lot of CPU time making nice antialiased renders!). You seem to need to set it lower when your render is higher resolution, for a similar feel in quality.
