@@ -1,9 +1,9 @@
-Welcome to the hpc-bin wiki!
+Welcome to the Frost group HPC wiki. 
 
-[[Jarv's Guide to the HPC]]
+Tips and tricks for using the EPSRC National ARCHER2 facility [[https://docs.archer2.ac.uk/]], and Imperial College's CX1 [[https://www.imperial.ac.uk/admin-services/ict/self-service/research-support/rcs/computing/high-throughput-computing/]].
 
-[[Jarv's Guide to Gaussian]]
+[[Jarv's Guide to the HPC]] - 2015
 
-[[Jarv's Pymol Horrors]]
+[[Jarv's Pymol Horrors]] - 2015
 
-[[Jarv's VASP Snippets]]
+[[Jarv's VASP Snippets]] - 2015
