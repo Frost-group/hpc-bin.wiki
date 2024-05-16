@@ -10,6 +10,27 @@
 
 ` show spheres ` - the way to solid state joy; show vdW spheres for your atoms
 
+# Extracting for quantum calculations
+
+Pymol actually has quite a nice Python based scripting / extracting language, and as it is built into the viewer you can experiment 'live' and then develop this into a pymol script. However, I find it really difficult to remember the syntax.
+
+For instance, extracting WHOLE amino acid residues within a cut-off around a metal ion, for metalloenzyme quantum calculations.
+
+```python
+# Extract around the Zn site to generate a cluster for higher level quantum calculation
+
+load '../0001-Svensson2015-SI/TSII.xyz', TSII
+
+create TSII-3A, %TSII and byres (all within 3.0 of name Zn)
+save TSII-3A.sdf, TSII-3A
+
+create TSII-4A, %TSII and byres (all within 4.0 of name Zn)
+save TSII-4A.sdf, TSII-4A
+
+create TSII-5A, %TSII and byres (all within 5.0 of name Zn)
+save TSII-5A.sdf, TSII-5A
+```
+
 # Ray Tracing
 
 A good starting point for ray tracing:
