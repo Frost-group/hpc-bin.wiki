@@ -14,10 +14,14 @@ We mainly do quantum chemistry (Gaussian, NWCHEM) and electronic structure (VASP
 
 ***
 
+## Fairly current info
+
+[[Jarv's Pymol Horrors]] - 2015-2024
+
+[[Imperial HX1]]
+
 ## Older info that may or may not be useful
 
 [[Jarv's Guide to the HPC]] - 2015
-
-[[Jarv's Pymol Horrors]] - 2015
 
 [[Jarv's VASP Snippets]] - 2015
