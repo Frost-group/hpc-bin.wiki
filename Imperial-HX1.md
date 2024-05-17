@@ -1,8 +1,17 @@
 # Imperial HX1
 
+## DO NOT FORGET
+
+You MUST submit to the HX1 queue, otherwise your jobs will queue and then evaporate. 
+
+i.e.
+`qsub -q hx mace_foundation_test.qsub`
+
+## Background
+
 HX1 is our new (2024) cluster at Imperial. It is a thing of beauty and a joy to behold. 
 
-They are currently restricting access to people who know what they are doing, so the shared file system is not being overloaded, and generally the queues are short. 
+They are currently restricting access to people who know what they are doing, so the shared file system is not being overloaded, and generally the queues are short. It is therefore a thing of beauty and a joy to work on. 
 
 https://icl-rcs-user-guide.readthedocs.io/en/latest/hpc/pilot/hx1/
 
