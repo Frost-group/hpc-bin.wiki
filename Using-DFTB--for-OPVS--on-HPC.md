@@ -31,14 +31,18 @@ Once you have loaded the relevant modules to run DFTB+ you will need to generate
 All of these can be found on the Frost Group Github page https://github.com/Frost-group/Y6_Ru_Upconversion.git in the 
 DFTB+_OPV_Key_scripts. 
 
-The folder contains two subfolders DFTB+_files and Theodore_analysis.
+The folder contains three subfolders DFTB+_files, Theodore_analysis and Submission_scripts. 
 
 
- DFTB+_files folder contains the opv-parameter skf and spin-constant files ([opv-1-0.zip]  and example scripts to run DFTB+ calculations on the Y6 dimers [Example_scripts.zip] including saving all relevant files for Theodore analysis. 
+DFTB+_files folder contains the opv-parameter skf and spin-constant files in the zip file: [opv-1-0.zip]. 
 
+In order to run a DFTB+ calculation you need two files alongside skf files: geometry file (xyz file in our scripts) and dftb_in.hsd. Examples of the input file for OPV B3LYP, CAMB3LYP and LC-BNL data can be found in the zip file: [Example_scripts.zip]. 
 
-Theodore_analysis folder contains the key scripts need to run the Theodore analysis on the calculations
+An example of a python script used to automate submission of lots of DFTB+ jobs can be found in the folder: [Submission_scripts]
 
+Theodore_analysis folder contains an example input Theodore script [den_ana_D1_CAMB3LYP_Singlet.in] alongside a zip file containing wfc files needed for the different calculations [wfc_files_theodore.zip]
+
+Again an example of a python script used to automate lots of Theodore calculations on DFTB+ jobs can be found under the folder: [Submission_scripts] 
 
 
 
