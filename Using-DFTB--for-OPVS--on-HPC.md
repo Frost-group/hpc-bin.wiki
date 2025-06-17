@@ -1,4 +1,4 @@
-These instructions refer to how to install DFTB+, run calculations and do Theodore analysis on these calculations. 
+These instructions refer to how to install, run calculations and do Theodore analysis using DFTB+ with OPV parameters. 
 
 In order to run DFTB+ you need to install DFTB+ from the following Github page: 
 https://github.com/vanderhe/dftbplus/tree/unlockCamLinrespCasida
