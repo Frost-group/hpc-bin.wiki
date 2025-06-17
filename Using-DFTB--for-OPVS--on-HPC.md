@@ -26,9 +26,17 @@ export LIBRARY_PATH=$LIBRARY_PATH:directory_dftb+_installed/install/lib64 expo
 LD_LIBRARY_PATH=$LD_LIBRARY_PATH:directory_dftb+_installed/install/lib64 
 
 
-Once this is completed you will need to generate a dftb+ input file and download the opv skf file parameters from the Frost group Github page. All of these can be found on the Frost Group Github page https://github.com/Frost-group/Y6_Ru_Upconversion.git) in the 
-DFTB+_OPV_Key_scripts. The folder contains two subfolders DFTB+_files and Theodore_analysis.
+Once you have loaded the relevant modules to run DFTB+ completed you need to generate a dftb+ input file and download the opv skf file parameters from the Frost group Github page. 
+
+All of these can be found on the Frost Group Github page https://github.com/Frost-group/Y6_Ru_Upconversion.git) in the 
+DFTB+_OPV_Key_scripts. 
+
+The folder contains two subfolders DFTB+_files and Theodore_analysis.
+
+
  DFTB+_files folder contains the opv-parameter skf and spin-constant files ([opv-1-0.zip]  and example scripts to run DFTB+ calculations on the Y6 dimers [Example_scripts.zip] including saving all relevant files for Theodore analysis. 
+
+
 Theodore_analysis folder contains the key scripts need to run the Theodore analysis on the calculations
 
 
