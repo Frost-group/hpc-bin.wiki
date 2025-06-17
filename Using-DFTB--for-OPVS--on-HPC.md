@@ -28,7 +28,7 @@ LD_LIBRARY_PATH=$LD_LIBRARY_PATH:directory_dftb+_installed/install/lib64
 
 Once you have loaded the relevant modules to run DFTB+ you will need to generate a dftb+ input file and download the opv skf file parameters from the Frost group Github page. 
 
-All of these can be found on the Frost Group Github page https://github.com/Frost-group/Y6_Ru_Upconversion.git) in the 
+All of these can be found on the Frost Group Github page https://github.com/Frost-group/Y6_Ru_Upconversion.git in the 
 DFTB+_OPV_Key_scripts. 
 
 The folder contains two subfolders DFTB+_files and Theodore_analysis.
