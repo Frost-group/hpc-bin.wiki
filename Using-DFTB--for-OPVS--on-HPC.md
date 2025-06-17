@@ -7,9 +7,16 @@ module load FlexiBLAS/3.2.0-GCC-11.3.0 module load FFTW.MPI/3.3.10-gompi-2022a
 
 In order to run DFTB+ on a submission script the following statements must be included in the submission script
 module load FlexiBLAS/3.2.0-GCC-11.3.0 module load FFTW.MPI/3.3.10-gompi-2022a 
+
+
 export PATH=$PATH:directory_dftb+_installed/install/bin
+
  export CPATH=$CPATH:/directory_dftb+_installed/install/include 
-export LIBRARY_PATH=$LIBRARY_PATH:directory_dftb+_installed/install/lib64 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:directory_dftb+_installed/install/lib64 
+
+
+export LIBRARY_PATH=$LIBRARY_PATH:directory_dftb+_installed/install/lib64 export 
+
+LD_LIBRARY_PATH=$LD_LIBRARY_PATH:directory_dftb+_installed/install/lib64 
 
 
 Once this is completed you will need to generate a dftb+ input file and download the opv skf file parameters from the Frost group Github page. All of these can be found on the Frost Group Github page https://github.com/Frost-group/Y6_Ru_Upconversion.git) in the 
