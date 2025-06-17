@@ -1,4 +1,4 @@
-These instructions refer to how to install DFTB+ on the cluster for use with the opv skf files. 
+These instructions refer to how to install DFTB+, run calculations and do Theodore analysis on these calculations. 
 
 In order to run DFTB+ you need to install DFTB+ from the following Github page https://github.com/vanderhe/dftbplus/tree/unlockCamLinrespCasida
 NB: You cannot just use the Conda installation as this does not contain recent additions. 
