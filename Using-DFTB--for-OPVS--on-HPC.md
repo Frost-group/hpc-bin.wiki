@@ -1,8 +1,13 @@
 These instructions refer to how to install DFTB+, run calculations and do Theodore analysis on these calculations. 
 
-In order to run DFTB+ you need to install DFTB+ from the following Github page https://github.com/vanderhe/dftbplus/tree/unlockCamLinrespCasida
+In order to run DFTB+ you need to install DFTB+ from the following Github page: 
+https://github.com/vanderhe/dftbplus/tree/unlockCamLinrespCasida
+
+
 NB: You cannot just use the Conda installation as this does not contain recent additions. 
 In order to have installation the following module must be loaded 
+
+
 module load FlexiBLAS/3.2.0-GCC-11.3.0 module load FFTW.MPI/3.3.10-gompi-2022a 
 
 In order to run DFTB+ on a submission script the following statements must be included in the submission script
