@@ -16,6 +16,8 @@ We mainly do quantum chemistry (Gaussian, NWCHEM) and electronic structure (VASP
 
 ## Fairly current info
 
+[[Jarv's recommended Debian packages for science]] 2002-2025
+
 [[Jarv's Pymol Horrors]] - 2015-2024
 
 [[Imperial HX1]]
